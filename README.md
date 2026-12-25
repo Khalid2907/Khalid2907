@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I’m Khalid 👋
 
-<!--
-**Khalid2907/Khalid2907** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a full-stack developer and visual identity designer based in Giza, Egypt. I’m a CSAI student at Zewail City UST.
 
-Here are some ideas to get you started:
+I like working on both sides of an interface. For a clinic, that means shaping the visual identity and building the steps a patient takes to book a visit.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+[Browse my repositories](https://github.com/Khalid2907?tab=repositories)
+
+| Project | What you can do |
+| :--- | :--- |
+| **Wi-Fi Tracker** | Compare daily data usage and check how much of your plan is left. Your history stays on your device. |
+| **MacWin Monitor** | Extend your Mac desktop wirelessly to a Windows PC on the same network. |
+| [GM-Scrapper](https://github.com/Khalid2907/GM-Scrapper) | Turn Google Maps listings into a spreadsheet with contact details from business websites. |
+| **MOTION** | Explore physiotherapy and sports rehabilitation services at a New Cairo clinic. |
+
+**Tools I use**  ·  `Swift`  `C++`  `JavaScript`  `HTML`  `CSS`  `FastAPI`  `Playwright`
