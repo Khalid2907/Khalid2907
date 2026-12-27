@@ -21,7 +21,14 @@ I build practical software and thoughtful digital experiences—from native desk
 
 ## Toolkit
 
-<img src="https://skillicons.dev/icons?i=swift,cpp,js,html,css,fastapi&theme=dark" alt="Swift, C++, JavaScript, HTML, CSS and FastAPI" height="44"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" alt="Playwright" height="44">
+**Languages & UI**  
+<img src="https://skillicons.dev/icons?i=swift,cpp,cs,python,js,ts,html,css&theme=dark" alt="Swift, C++, C sharp, Python, JavaScript, TypeScript, HTML and CSS" height="44">
+
+**Frameworks & backend**  
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,dotnet,postgres,socketio&theme=dark" alt="React, Node.js, Express, FastAPI, .NET, PostgreSQL and Socket.IO" height="44">
+
+**Tools**  
+<img src="https://skillicons.dev/icons?i=playwright&theme=dark" alt="Playwright" height="44">
 
 ## GitHub activity
 
