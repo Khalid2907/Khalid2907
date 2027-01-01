@@ -28,7 +28,7 @@ I build practical software and thoughtful digital experiences—from native desk
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,dotnet,postgres,socketio&theme=dark" alt="React, Node.js, Express, FastAPI, .NET, PostgreSQL and Socket.IO" height="44">
 
 **Tools & platforms**  
-<img src="https://skillicons.dev/icons?i=git,github,vercel,npm,playwright&theme=dark" alt="Git, GitHub, Vercel, npm and Playwright" height="44"> Swift Package Manager
+<img src="https://skillicons.dev/icons?i=git,github,vercel,npm,playwright&theme=dark" alt="Git, GitHub, Vercel, npm and Playwright" height="44">
 
 ## GitHub activity
 
